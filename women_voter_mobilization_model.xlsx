@@ -1,0 +1,24 @@
+# Women Voter Mobilization Model
+
+## Worksheet 1: KPI Calculations
+- Total Voters: $[TotalVoters]$
+- Engaged Voters: $[EngagedVoters]$
+- Outreach Efforts: $[OutreachEfforts]$
+- Engagement Rate: $=EngagedVoters/TotalVoters$
+
+## Worksheet 2: Scenario Analysis
+| Scenario          | Description                              | Expected Voters | Potential ROI |
+|-------------------|------------------------------------------|------------------|---------------|
+| Scenario 1       | High engagement with community events   | $[ExpectedVoters1]$ | $[PotentialROI1]$ |
+| Scenario 2       | Online campaigns focused on social media| $[ExpectedVoters2]$ | $[PotentialROI2]$ |
+
+## Worksheet 3: ROI Metrics
+- Total Investment: $[TotalInvestment]$
+- Total Returns: $[TotalReturns]$
+- ROI: $=TotalReturns/TotalInvestment$
+
+
+### Instructions:
+1. Replace the placeholders ($[Placeholder]$) with actual values.
+2. Adjust the scenarios and KPIs based on your strategy parameters.
+3. Use Excel formulas for calculations where needed.
